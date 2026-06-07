@@ -1,0 +1,1548 @@
+[
+  {
+    "gregorianYear": 2017,
+    "rocYear": 106,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/106/106exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1SDrO_xG9MG6Kmcg1H9ibY_NM410de9VF/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/16HOh22LGO2laMdfIZSpXIQG-lfADP7LB/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1ZUgFgSATej3dr-1SgKDRtjdmB8BJNYqD/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/1lkJulMy3LDaPetCw2kV0eU1K1uiK2Uqv/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1hbGHVdkMmiWxIZL1c5OTO9RUUZPgMUjB/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/1R-YtM-r-uEKOOztWQNSREsMqnWFX25ws/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/10JGzIlDxgOyUmcVZVn3E5os8trXbcorr/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1a2FJG15x_aFlDwJEe377et0cau-yYKK-/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/1nKOX2Y_Lc97oRP0CNdibx3sdWo4zWj2s/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "106年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1lNxgEVFB2iyFCu3P3YEFHlph6V3Xgy3h/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "106年國中教育會考各科能力等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1WLUg6XLQCTr4sWhuEN6_oMUjQk9Z74j7/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "106年國中教育會考各能力等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1wvk5vAcf-5Mo4zK0yzq-dNemBpgBL-pG/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "106年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1YnyrzqVGatDOhfoh6uQVGFnAaLCzhgWc/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "無浮水印題本(國英數社自)",
+        "url": "https://drive.google.com/file/d/1BTh1wYnbiAfHiBEwR1ytMT56mb_9mQP4/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "106年國中教育會考各題通過率",
+        "url": "https://drive.google.com/file/d/1oDAibMFZd8jdpv3P3NNPSHKWglk60kwq/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "106年國中教育會考各題鑑別度",
+        "url": "https://drive.google.com/file/d/1Y1-8pYBnlUflQX3RtoACMC07tC37prcX/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "106年國中教育會考寫作測驗各級分人數及人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1nKIgzLLW52PdgHf6N8XNvuYbRKzXYMYE/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1-QCTmtZeuxOMXQUjXJw6qDEOdLaZOPmE/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/1tKwe-D7b309b5WQVWd9MCwh5szb86VOc/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/1O4aKP43NtCefSznHKzxCV4vEc91SuGDd/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1zBa9BZG56H3EcrBRJndT5a2gbsLt33aH/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/1bSn0hhkrQ0MwSIRG86JqOjrsO3MlayQM/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/1YdtVN1P8QC-iF5Gz0SWMVHl9sRSBnhCw/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/19tPmT_p_S_pVzd0ZXEDNKmQt0ZdVMzmo/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/1G6nm0rTvVGPYVbhj_1LotWbdKdbnEdAZ/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2018,
+    "rocYear": 107,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/107/107exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1XigR8bMEJoG6lwe8yhsbKpHn3MHfUSeY/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/1uYkpWEpmYaoF8vFrMoEcuGOeyqOPqWjA/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1IvOzDGWeI3jNXhG1EjvJFSDmQrt1dX0_/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/1o9HsmNT7ydexWB8IhdEeOJ47MEaSN6jq/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1ToSEBw4hLa4GGonGdUUf70Dibg4juSDw/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/1096OHyvKv8NYOJQeIA-c_utM0jHzNZfI/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/1331V76tWuKofLTQ2Lx4U_pEJ6ZR4SG0J/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/13zTtdH_y-6OR5RDSvMfEKDSRyZe-pqPU/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/1liuOGMSy_z_57Gbu9psuWPxQw_8oAt32/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "107年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1ycrGkFBOTJAc32b6Y5P0Hbf7ZhJsIb6b/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "107年國中教育會考各科能力等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/14KL4AVWTAlaIl0Inw6uYMWm8BwvMZf77/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "107年國中教育會考各能力等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1WduJQYUOVt5eiKgGaLVCHlvjdBFwhZcV/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "107年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1STxEsjg4CE9R6x3e8nP1xoN66Vpl4V09/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "107年國中教育會考各題鑑別度",
+        "url": "https://drive.google.com/file/d/1I_6Zbe60IiUAp_Sizhin3831P_ZCzxFL/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "107年國中教育會考各題通過率",
+        "url": "https://drive.google.com/file/d/1dvKl1yAEf1V7Gw6d92ydWgi6jxoQlbyU/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "107年國中教育會考寫作測驗各級分人數及人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1zBFmhnDW7tPyvPVoa99MyaFMw2poXHxV/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1f32zYI98Ndlte7nGlme0OQW23SfdVO4d/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/1smk7mt5LCAuAg997V8yIIW3dsX1Qy77d/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/1HPM1aG6uLi0QcB4ZNzDPdP6m-mUpTY8j/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1H29-PUA1UGst3ydWcaLTLkoJ5M6J6asj/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/1ZgPa2BVczyPelLZ7eMsk_uqt1JNc8z55/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/1QsHEqse7mwC-OQ5FU1fOMO-CYt2ZPNCX/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1lk8aw7qoSQ_FyEJDO8DGCzKs22qYBoen/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/1ChxMSpZ4LLC5iXwgnONwEjS8EFcJeG-z/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2019,
+    "rocYear": 108,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/108/108exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1M5ObFB8NhhzocLtxc11O2VREq_h1-YBb/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/1G4brkSQwKSVS960xoiTAQpAhO8V-q-WR/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1hOalLevzC7KOVol8OqQqNZ2QPk0pWWff/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/1kv7IPubkZqdd4Sm9NJQ4TneXHS4Nj5Qu/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1z8bQ38BFxWvXiHr_yxD6pv9UXy8sxW6v/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/1C630omQei1JS6Y3ePM3LA1LPk7Yd0cnV/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/1ouI9tIEJETAGqzh4V1OwB1t83ouA-CaH/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1ZVi5WqoWsZOq83HmVSoiuy4nCxNLD54o/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/1BXf0z9hqcmlnefKk1XKLQQp1ec6V1azI/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "108年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1BeoNy6eqyFkvCwcVww0mqEXyGYrzCi-v/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "108年國中教育會考各科能力等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1nZWVPtBNtlniTNYTPMVOXih0HxlAW-zG/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "108年國中教育會考各能力等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1LES2ZKCrjJdEBw9oa-Ez_m3wd6fqENiv/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "108年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1WdUd66Fulq0I-dKYuGccWxFUtC0yv9J0/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "108各科通過率",
+        "url": "https://drive.google.com/file/d/1DUaGPrKEffWc-XG9sIqx8OqDZbJupIa8/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "108各科鑑別度",
+        "url": "https://drive.google.com/file/d/12qjVZ8BDaq19jixmdiIudQgR1ZqFtgiz/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "108年國中教育會考寫作測驗各級分人數及人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1zPFlefioavE-qxvowyl99T2DqIh9TvJl/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1tOQKTVH6esxgLHKfSzWj692kea6jVovQ/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/1ZNZzlGHUNZXoNJrTpThpr8T2Zas1cgjn/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/1zCN-HwOe7FEbFzOy4Y7vgtEjYGiFRiaW/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1Z4LLS_aBPxjHuldsIL6A9H_KcRG7Bxzr/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/1Lk2MRieCnK_ahvCN0sRZ_HVqYBzeMzds/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/17V3NFy-9_rrT7nV1sroeXKXKAWLKYFUw/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1qppvAP7iC_VNwM-9H4vLhss6OKBnxIhx/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/1pT5VLgJ6MbPGjwvmUOzLCXK265Fkf1-n/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2020,
+    "rocYear": 109,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/109/109exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1zj_iw_7T3M6BgmGZkFOIIGNghr02dWPk/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/1QcMOuGHaby1_huKWY6a2gSt6Vm0GusW7/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1ycJSiLZTSTqltZidwaL2of6_q1wUvGS1/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/1RpB4Y6I7FE2ADaTm-lKQYFLZU8LLjRhx/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/14uTgONqVcy8uRMe0rgRWr7CRBvkp5TJ1/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/1jZJWQoO6mQZ_vWMmBcpJMC7bHdXIiJf0/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1y_1Sc8yH-iHtS6eBcLOCm_9fnmL2aFjf/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/1nDVCh0u-MAApDFlv0kTVhFr_v7VKNVgP/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "109年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1I-PqtdKEBGWHWGn9dYrUAUlT6DlVxk6s/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "109年國中教育會考各科能力等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1-phISchU3MW9M6Edf02i403ndlACQeaw/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "109年國中教育會考各能力等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1NDHgglcmeWR3Ga53TQgu41SRQV42Ynzs/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "109年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1GlwztV1C-z1gwVgk28YKNEpGAkb_ruls/view?usp=drive_link"
+      },
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "109年國中教育會考(補考)試題題本暨參考答案(zip)",
+        "url": "https://drive.google.com/file/d/1ckIXKIRBFvhnlCqnWh3vxujnIAVunaI-/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "109各科鑑別度",
+        "url": "https://drive.google.com/file/d/1B8_4arurIcU5E8FD_icMInCbO3SGbVtQ/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "109各科通過率",
+        "url": "https://drive.google.com/file/d/152pYdizLEA7frTUgrMgyHo12qCKWSTyJ/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "109年國中教育會考寫作測驗各級分人數及人數百分比統計表",
+        "url": "https://drive.google.com/file/d/10Ib_oh6f3QyLw-6SHRSTANK4yk42op3Y/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1qxMI09W8tzJTfkLVmHXTHpaZUViYE5de/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/1_R0nC6IlxLbg4jcRPd7A--Ao9UvPqdWX/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/1vBRCo03eNG7Vufjfs4QN2p1qXdKaRECV/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1xPjXc7SNhimY6hwimBP8eOm2PNoh43M0/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/15o4g46t-5WZmAPGlBsiSUi5wyHucKe6C/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/1YvvezgQVRLZjI1ER1xcyW498wHdpvXfP/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1VuLT-jjgyip51C9YMsPA7DKuHSlyygca/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/15c6kWYlU98oimDy6Autf5yX1tSi4YFka/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2021,
+    "rocYear": 110,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/110/110exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1z7jBxC9t24e2Y3WK71XxWe0JOjJRLcNW/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/1TQg3cRXlQfSAAbH4keJGSGT1n4sFjwN5/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1BNnGYauKt4ojl-nI__oJUPvS9-XAxn5a/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/1z5dk4Ar0QaZT_6dPsu2ZVP8_OBwe6LnS/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1jeGXKMm5auA68Z7SGzQo-bXq1opG6Knt/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/13skZnxDMUs9pBaubywOrPwbwitzVFW5y/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/1sKc4iLzr8WlbbxMA83Y0NNryYv9rqHiG/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1pBrjHnXMCyTGmZgThvLVBpBlZaQkyU9t/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/124Y-9HcPGeNzpQPe6Osl4X7A_xNIT0UA/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "110年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1f93q2V_TMydp8y6rsM1KaroeNSQ6YVNB/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "110年國中教育會考(補考)各科等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1V1ZHLwmziYIcIU8LNm4fejiTL69OCTQ7/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "110年國中教育會考各科等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1SIKq8C7JFyCuOheBL5oUCG-6JwJeSZN9/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "110年國中教育會考各等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1qHzKZo7pj1eI3MMwl9SCP3V4qyRor7B6/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "110年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1xo5ZKGetjwyIwSfcTEfIqPOZ_63e_UaW/view?usp=drive_link"
+      },
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "110年國中教育會考(補考)試題題本暨參考答案(zip)",
+        "url": "https://drive.google.com/file/d/1TZzVeo3kYQ8Uz7BdH7BXmoytcjcZQim5/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "110各科鑑別度",
+        "url": "https://drive.google.com/file/d/16lpLhvdy5Sc-qmwk867eWEihCvNftHTG/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "110各科通過率",
+        "url": "https://drive.google.com/file/d/1hfOMmh6c_zmNNXIEkjnCdtZcx-QMfY3a/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "110年國中教育會考寫作測驗各級分人數及人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1AzsIUsddlTBiMDM-kIu-6cyA9aZvYCzC/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1iqbYSsd40C1BwZCG1isPlPpTRO7O0JJp/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/1cXNkZJefctBnrDVZaRYR9mpuJ757VnN9/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/1iQoEYJ5YHXDXXCV6kuJ1xUrKm7OMFPdb/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1yAjPFRI2t5kKvEOMrSD9mo7a8cUw_UZj/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/1iBXjnkKnJgIOgMvWkcy0UZqjHcZVMqps/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/1lAQdHSjg1fWb5tcGEcYzOnG-nZzzhCK_/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1GrhNiGMlRefG7CNG0TBmqj_Qsb8YOcbs/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/1TtGVd9y0ORTPIjB35eWaimGoVSqiLB1a/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2022,
+    "rocYear": 111,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/111/111exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1IeMHI4BmTpC_2Oc1lQ1Qj6XWHDf9qwGd/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/17TjMgVA4xXZYPlSPW9idgheMY9LR5agy/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1AkgLsD9UNsfIhulaXSqMGLKdXoWWPT4P/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/174XqqVxF7_kIR7aqRaHpDe9m8-YJBFzY/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1IyJBtIjySeyVAisE1YiCclYsSldQpHBf/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/1EVRfZmxfQQMTQ-2ksTmb1i5sozNM819a/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/15GDoX37pXdUsluIw79o2bkhgfiL1HxCG/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1th-vb5HCBAhIv65OKXY646kHYbyggwQu/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/1OiQVdqtDQauNW_qwlCFTWLmcfBHuCjdm/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "111年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1JjoXzUIeHPDQt49WhtRNSK41fO2WyINs/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "111年國中教育會考各科等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1fjJguHPKvqwZRQh4sA5j0JbYIR2kUxV4/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "111年國中教育會考各等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1hTSjdXjUX3C9BaCbqACYMHYm5AxYXGrW/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "111年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1jUgFqlylHpq0IX2cf6JXl4TgEhJCgDfO/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "111年國中教育會考(補考)各科等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1GrZFOZqlCoQrwYx8Gemn_Jbs0lmL1fGD/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "111國中教育會考各題鑑別度",
+        "url": "https://drive.google.com/file/d/1c6y7JJ4mpCDVF-h4e9yNneYCptrS59Zn/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "111國中教育會考各題通過率",
+        "url": "https://drive.google.com/file/d/1Pzu_Pw8vZGV074zemF0BQp59nJgQgEsO/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "111年國中教育會考寫作測驗各級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1D9Jh-ILVI_APi2vrpiKo7GPEWcbPYk-o/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "111年國中教育會考數學非選擇題各級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1ZmeOx6OttYN832KUxbyKkhmlUz_i_1u2/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "111年國中教育會考各科試題分析",
+        "url": "https://drive.google.com/drive/folders/1QmkHPUZfsYAIYMJuyInVubvvZdi9r7XG?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1SXBUEWkZD4qAZpJaMtayd6oBkcx7Kl1L/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/10Th-dkkR-Cesgbc8QzlEgRThZvXGgjtl/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/1JKwK43EuSZjGstPRYtQAjznAsCP0V3Cn/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1XMvWkIqRV1ugpwj5L10cMx1vqB4urVX5/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/1Bfuv_CNbCcg5Ye6TX39Gm4MdCCIzrN0F/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/1NN-plCtEvrJ1AriYqOCe51zNO1KLgB4p/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1XHsiUwLebCLxUfW4tG1Uh_IwjQQEVnwo/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/1lhGDbkjuwyvOaaGvBudugcr7pwFERWGU/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2023,
+    "rocYear": 112,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/112/112exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1OT5r0que_0bXSy0kwLEOEJMssce2OnL0/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/1ryCrnCTkwWib6PTbw-PPHCcV7K3Tc2p4/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1EUA2uOUApWOF-rrB91umx2Hi887KQ_3t/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/1dy9SuFFJro5R8SOIZRbA8ytq2Ol-UnZ9/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1SXbjT6B_F8eQh2GZEvB6KmgR0k2lDK8A/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/119yW4wSJXxczoMJqGihwXOsu94p8cmXU/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/1im3JF0E8d8RC__Z8MW9MQXCuonjPN3f_/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1vIVX90btDzk3XnNVfSQv0wRTw2A6omjL/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/1Bo87vJFakmGzyUqqjHzTCF-fv75DFgx_/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "112年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1Wbv2cPa-QvByEe99596jmxy6nGCwAYHu/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "112年國中教育會考各科等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1s6EcMmbFWK37VdyUk3t-xwayVkStCrc0/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "112年國中教育會考各等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1oGoPEX1HtR0FBCT8q2OmYgnXM4myqlV2/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "112年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1RPmTPEFncfOrbO_akYsqxQstg8Z3E6xr/view?usp=drive_link"
+      },
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "112年國中教育會考(大陸考場考試)試題題本暨參考答案(zip)",
+        "url": "https://drive.google.com/file/d/123Ces4i6b8sOchlWEPQ0AbHAX4-u0Kcq/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "112年國中教育會考大陸考場各科等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/13IGS_C6G1BRZJUB07gU19bym9QJd9KJx/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "112國中教育會考各題鑑別度",
+        "url": "https://drive.google.com/file/d/1ws0EYWDpWsWBAS5w1YB4wUZWwIsWEVJh/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "112國中教育會考各題通過率",
+        "url": "https://drive.google.com/file/d/16ysF1jgYwJ_1gmt0veV1Z8398BmIQbjJ/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "112年國中教育會考寫作測驗各級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1QXJdFkqx59CGKzfJ-uBzykkWOVTC3ubj/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "112年國中教育會考數學非選擇題各級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1HnQFyHW_oCyDMENLmMFAsyQK5zIWWsSk/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "112年國中教育會考各科試題分析",
+        "url": "https://drive.google.com/drive/folders/1Uz1SmwJkkYPGypJGTp9zp7uMPskNdHAE?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1x2RjSG5jR9ahz9GJgjX78oHaGdphhhmY/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/12qM8jSZRWipRXGwUE45FElhf4OmnSw9S/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/1nMSkzBqWeMboitOQHeEYP6QrvSOucak4/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1DL_AbbejRdtoBnnFO6FdstuY9-aRzYGE/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/117u2Cd6zVJWdCJzHS-MfKLLjEXfo8CE6/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/1MbUxO0nhWCjkLFu2iARpTqW8rsi9isDv/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1p3a5kUg5Sj9m1--_6ph-Fj1NAwlRRGmz/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/1n2sF-cSe0O0d5p5pjCfEL573iT953rMA/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2024,
+    "rocYear": 113,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/113/113exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1cWlogP9FBRX1eD5kjgVDP2_6f8VCLSB4/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/1YzrMP9JN6st0fcL5Vg_D0J75wUSBHOpW/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1fhW7ywN8LoIGGroAMQS5JzqCStKlY2Ux/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/1Xr5AwMNQipYZblCEbZadyBvLVcT_8XSv/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/1iAZySLpGHqKdwyIlriM58ve8vW9aMV0Q/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/1MXfrOI_4KyxF6A-2NNd_J_eIuo3Epa46/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "113年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1t0f7uXr1iunZ7wPXCwhsiKhF9Rflr7tE/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "113年國中教育會考各等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1A_N0778O5ldSG6BztwvjgBFFg2i0RR0F/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "113年國中教育會考各科等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1psTPcUQ_BpJbIFvPV7Hj4iaQYZJibrt7/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "113年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/11D_cR5mCsiAgIvCXCN-k7N6pYhNrHi51/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "113年國中教育會考各題通過率",
+        "url": "https://drive.google.com/file/d/1NpFiGL8A6KVR-Hyn_M7u1JhvXNOTqPOr/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "113年國中教育會考各題鑑別度",
+        "url": "https://drive.google.com/file/d/1YOdEP_E1_m2AdpsFk5RnPhDndDrGJ--r/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "113年國中教育會考寫作測驗各級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1Ot7Uvd1zNc7_WulyvarzGT9JOr9Apx8l/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "113年國中教育會考數學非選擇題各級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1QG4efOK4_M7hhm_UDpjh1JU-6ZfT77D5/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "113年國中教育會考各科試題分析",
+        "url": "https://drive.google.com/drive/folders/1f39LUoFXo4ygPCH3alu5j80K4TSpqsfl?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1K7Z2yQ9s-UpgoYSuOKhxnTvv9TlFwwFO/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/1RX4DlMGGUTXRUBIwueC4LGo6p7Lox4iN/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/11ciX2wAIYjjgceu81mwOd4Rq4lYdYMw0/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1WvR7iPlF4wrweXvImvx1i8wY9oN6OxHb/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/1tgW6UuyeZ_I0-N80AaZ17uvW6Dvt_JHN/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/1mimetKVCcVHcal93-IW7scnsja6DlxNP/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1DzrWnAQ298WQ8BZ7VpUdUJ8ryiSq7b7R/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/1xIIaItVCwd85cyq6dGimAvsW05q0smpI/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2025,
+    "rocYear": 114,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/114/114exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/175hz0lHG4GTDNxYet9lrRDu0lmC_G08o/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/11HW_piDqYm9Gq6qo-BSONsxZ-jgTri4h/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/15yGt7NgV0OsYTP8LdYF7BCntfTjZwQ7q/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/102j8F3hoCvGgMCVP6x6oHN9cCd0R6_Ii/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/1NQNXowVBpE4N7i790_88YXZ03zt2ktFn/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/1c2AGC67Bq344EdGSZkO9SZhrY50hHTJx/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "114年國中教育會考各科能力等級加標示與答對題數對照表",
+        "url": "https://drive.google.com/file/d/1ath-dpjr8pS9qG9MBgkmCrhjcGN_SRqX/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "114年國中教育會考各等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1rlvHxakydc-EqMAaUS4PY0LOa9UdkKPj/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "114年國中教育會考各科等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1HRUm5-qi-DR6FO5ofUQsEgKvlBOtyW0w/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "114年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1YMlxyY9RhJj4GnqiKzigwRXBGf3kSV6F/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "114國中教育會考各題通過率",
+        "url": "https://drive.google.com/file/d/1hwzaBmzmD0sYPw4q1KVCBW6Vq5OviriH/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "114國中教育會考各題鑑別度",
+        "url": "https://drive.google.com/file/d/1deYp06C-xErJpmPGVHJ6T7hptfEkkJ70/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "114年國中教育會考寫作測驗各級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1h6Z-vm-3R3_oq7Lg3KNpqZjQyiDp7KPw/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "114年國中教育會考數學非選擇題各級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1NMloL9VhJa-5VOuiEt7mHw9i4uBnJza8/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "114年國中教育會考各科試題分析",
+        "url": "https://drive.google.com/drive/folders/1diphWMmFmHVSsLzkX8hvMgTHfbtfvc5f?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/12qsAjT9hZmLlUVlyIVuWXBVh2EwN_dNn/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "五級分",
+        "url": "https://drive.google.com/file/d/1-dF82RWJZmPur8ZS_H2FTZ94KEHFc5R5/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "四級分",
+        "url": "https://drive.google.com/file/d/1KAwA7ciXY1bSBeWGPPYSNuuh1iG31TWB/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "三級分",
+        "url": "https://drive.google.com/file/d/1ETD6ijohLO4TXxugi5BgjhByXhxdTyRG/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "二級分",
+        "url": "https://drive.google.com/file/d/1d-z3cn0MPMLj1P0gRVrIZnHDB2sI6x9x/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "一級分",
+        "url": "https://drive.google.com/file/d/1WFBMajVFGw2tkAiVF2degOM28yGBnwaP/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1WyzgANurK2S0mkY5aPMgrkLu4jOl6AxK/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/18F_IwDZs0-oGyhWWcDh__LxW8DnU27Vb/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "gregorianYear": 2026,
+    "rocYear": 115,
+    "officialPageUrl": "https://cap.rcpet.edu.tw/exam/115/115exam.html",
+    "resources": [
+      {
+        "subject": "answer",
+        "type": "answer",
+        "label": "參考答案",
+        "url": "https://drive.google.com/file/d/1fxfOLQPMdCEMSuziD1qsQZg3vVOGt8df/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "試題說明",
+        "url": "https://drive.google.com/file/d/1uCImBYbMxkme8DxV2Wj5RdxBnNgTeD5n/view?usp=drive_link"
+      },
+      {
+        "subject": "writing",
+        "type": "question",
+        "label": "寫作測驗",
+        "url": "https://drive.google.com/file/d/1NceEHPUXT0fZo6UgdCuSdGApQ4embM0t/view?usp=drive_link"
+      },
+      {
+        "subject": "chinese",
+        "type": "question",
+        "label": "國文科",
+        "url": "https://drive.google.com/file/d/1FQtq4_a4GTsTKURdzPhDkKmONKRXtTJ9/view?usp=drive_link"
+      },
+      {
+        "subject": "english-reading",
+        "type": "question",
+        "label": "英語（閱讀）",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view?usp=drive_link"
+      },
+      {
+        "subject": "english-listening",
+        "type": "question",
+        "label": "英語（聽力）",
+        "url": "https://drive.google.com/file/d/1zRjsoyQhLRJfmmHtBJfi5qJa6ND1uVJ6/view?usp=drive_link"
+      },
+      {
+        "subject": "math",
+        "type": "question",
+        "label": "數學科",
+        "url": "https://drive.google.com/file/d/1G-grfVw1NldMD3TRG-7Lco-yOuaoTKoK/view?usp=drive_link"
+      },
+      {
+        "subject": "social",
+        "type": "question",
+        "label": "社會科",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view?usp=drive_link"
+      },
+      {
+        "subject": "science",
+        "type": "question",
+        "label": "自然科",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "115年國中教育會考各科等級加標示與答對題數對照表(PDF檔)",
+        "url": "https://drive.google.com/file/d/1PpG5c7rijz5guz6T1XwkeIRwtrV3f0uL/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "115年國中教育會考各科等級加標示人數百分比統計表",
+        "url": "https://drive.google.com/file/d/1Cosscfa4fXDuPmmjW5jKawtPr0yhPFdL/view?usp=drive_link"
+      },
+      {
+        "subject": "levels",
+        "type": "level-table",
+        "label": "115年國中教育會考各等級類別暨寫作測驗級分人數百分比統計表",
+        "url": "https://drive.google.com/file/d/19L4yeX62fwJEJSJXGnfNPSLmSa7VldNL/view?usp=drive_link"
+      },
+      {
+        "subject": "info",
+        "type": "info",
+        "label": "115年國中教育會考各科計分與閱卷結果說明",
+        "url": "https://drive.google.com/file/d/1z8t9ynUqMNzlHBbdaYjnRakUMLK0LIiX/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "六級分",
+        "url": "https://drive.google.com/file/d/1MSG0LyS7baOyiQljRUhAnav11YCl81AB/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第一題",
+        "url": "https://drive.google.com/file/d/1_Zwk8LMTF5_KLubGcUm5YkK_5NJFSETk/view?usp=drive_link"
+      },
+      {
+        "subject": "other",
+        "type": "other",
+        "label": "第二題",
+        "url": "https://drive.google.com/file/d/1pYr0Q3k9ESvqoQCiy0sHjHL4u_508eQO/view?usp=drive_link"
+      }
+    ]
+  }
+]
